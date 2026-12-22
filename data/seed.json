@@ -1,0 +1,10 @@
+{
+  "note": "Synthetic leads for the demonstration.",
+  "leads": [
+    {"id": 1, "company": "Muller Maschinenbau", "contact_name": "Anna Muller", "email": "a.mueller@example.de", "country": "DE", "status": "new", "next_action": "2026-12-22", "notes": "Conveyor supplier, keeps supplier list in Excel."},
+    {"id": 2, "company": "Nordwind Logistik", "contact_name": "Jonas Weber", "email": "sales@example.de", "country": "DE", "status": "new", "next_action": "2026-12-22", "notes": "Four sites, contact form only."},
+    {"id": 3, "company": "Kern Precision", "contact_name": "Katrin Kern", "email": "k.kern@example.de", "country": "DE", "status": "contacted", "next_action": "2026-12-29", "notes": "Replied once, wants a call in January."},
+    {"id": 4, "company": "Bergmann Umwelttechnik", "contact_name": "Reto Bergmann", "email": "reto@example.ch", "country": "CH", "status": "new", "next_action": "2026-12-23", "notes": ""},
+    {"id": 5, "company": "Atlas Robotics", "contact_name": "Youssef Benali", "email": "y.benali@example.ma", "country": "MA", "status": "replied", "next_action": "2026-12-24", "notes": "Asked for a price for one list."}
+  ]
+}

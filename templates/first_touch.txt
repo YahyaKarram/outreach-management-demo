@@ -1,0 +1,16 @@
+Subject: Quick question about {company}'s lead list
+
+Hello {contact_name},
+
+I work with small industrial teams on one narrow problem: the lead and supplier
+lists that get maintained by hand. Usually that means a spreadsheet that is
+partly stale, with duplicates nobody has time to clean.
+
+If {company} has a list like that, I can clean and deduplicate it and hand it
+back with a short report on what was missing. Fixed scope, fixed price, no
+subscription.
+
+Worth a 15-minute call?
+
+Best regards
+{sender}
